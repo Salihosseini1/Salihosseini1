@@ -14,5 +14,4 @@
 - تمرین‌های گروهی
 
 ### 📫 راه‌های ارتباطی
-- Instagram: @username
-- Telegram: @username
+- Telegram: @saha0724
